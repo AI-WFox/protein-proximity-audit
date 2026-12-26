@@ -1,0 +1,199 @@
+{
+  "_run_id": "R-LEAKG_S1",
+  "_script": "pipeline/diagnose_leak_vs_g.py",
+  "_commit": "de618d2-DIRTY",
+  "_dirty_files_at_start": [
+    "pipeline/gb1_proximity.py"
+  ],
+  "_started": "2026-11-16T02:16:50Z",
+  "_finished": "2026-11-16T02:24:04Z",
+  "_wall_clock_seconds": 434.6,
+  "_split": "S1-J70-01",
+  "_split_hash": "a9bdeb4e66db7f30c46acdeb91554f5c5afc73c766e73720da7ee2e0c77ee357",
+  "_n_test": 5732,
+  "_threshold_pct": 5.0,
+  "_hamming": 1,
+  "_seed_base": 20261112,
+  "_seeds": 50,
+  "_label_status": "DIAGNOSTIC, post hoc \u2014 raised by an external referee. It changes no measured value; it bounds what those values are allowed to mean.",
+  "_rule_as_registered": "\u00a7P11: ro khi >5% bien the test co Hamming <= 1 toi train",
+  "_reported_in_registry": 0.8025122121423587,
+  "_reading_rule_fixed_before_run": {
+    "K1_flat": "leak does not rise materially with g \u2014 claim stands",
+    "K2_rises": "leak rises with g \u2014 the experiment varies two things",
+    "K3_separable": "enough rows share the positions at Hamming >= 2, with positives, to run a separating sweep"
+  },
+  "VERDICT": "K2 LEAK RISES WITH g \u2014 from 0.00% at g=0 to 32.42% at g=100. The experiment varies two things at once and the manuscript may not claim it varies one. K3: a separating draw IS possible \u2014 rerun the sweep on rows that share the test positions at Hamming >= 2.",
+  "source_side_only_recomputed_pct": 1.5003489183531054,
+  "leak_vs_gold": [
+    {
+      "gold": 0,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_leak_pct": 0.0,
+      "min_leak_pct": 0.0,
+      "max_leak_pct": 0.0,
+      "n_draws_over_threshold": 0
+    },
+    {
+      "gold": 0,
+      "filler": "EP",
+      "S": 50,
+      "mean_leak_pct": 0.0024424284717376133,
+      "min_leak_pct": 0.0,
+      "max_leak_pct": 0.017445917655268667,
+      "n_draws_over_threshold": 0
+    },
+    {
+      "gold": 2,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_leak_pct": 0.8094905792044662,
+      "min_leak_pct": 0.034891835310537335,
+      "max_leak_pct": 1.4131193300767622,
+      "n_draws_over_threshold": 0
+    },
+    {
+      "gold": 2,
+      "filler": "EP",
+      "S": 50,
+      "mean_leak_pct": 0.9019539427773899,
+      "min_leak_pct": 0.2791346824842987,
+      "max_leak_pct": 1.9539427773900906,
+      "n_draws_over_threshold": 0
+    },
+    {
+      "gold": 5,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_leak_pct": 2.0286113049546404,
+      "min_leak_pct": 0.732728541521284,
+      "max_leak_pct": 2.9658060013956735,
+      "n_draws_over_threshold": 0
+    },
+    {
+      "gold": 5,
+      "filler": "EP",
+      "S": 50,
+      "mean_leak_pct": 2.0450104675505933,
+      "min_leak_pct": 0.8722958827634334,
+      "max_leak_pct": 3.1228192602930918,
+      "n_draws_over_threshold": 0
+    },
+    {
+      "gold": 10,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_leak_pct": 3.9818562456385207,
+      "min_leak_pct": 2.0760642009769716,
+      "max_leak_pct": 5.582693649685973,
+      "n_draws_over_threshold": 5
+    },
+    {
+      "gold": 10,
+      "filler": "EP",
+      "S": 50,
+      "mean_leak_pct": 4.152826238660153,
+      "min_leak_pct": 3.157711095603629,
+      "max_leak_pct": 5.478018143754362,
+      "n_draws_over_threshold": 4
+    },
+    {
+      "gold": 20,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_leak_pct": 7.934054431263084,
+      "min_leak_pct": 5.809490579204466,
+      "max_leak_pct": 9.647592463363573,
+      "n_draws_over_threshold": 50
+    },
+    {
+      "gold": 20,
+      "filler": "EP",
+      "S": 50,
+      "mean_leak_pct": 8.118981158408934,
+      "min_leak_pct": 6.210746685275645,
+      "max_leak_pct": 9.926727145847872,
+      "n_draws_over_threshold": 50
+    },
+    {
+      "gold": 40,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_leak_pct": 15.097697138869504,
+      "min_leak_pct": 12.82274947662247,
+      "max_leak_pct": 17.79483600837404,
+      "n_draws_over_threshold": 50
+    },
+    {
+      "gold": 40,
+      "filler": "EP",
+      "S": 50,
+      "mean_leak_pct": 15.071877180739707,
+      "min_leak_pct": 13.101884159106769,
+      "max_leak_pct": 17.847173761339846,
+      "n_draws_over_threshold": 50
+    },
+    {
+      "gold": 100,
+      "filler": "-",
+      "S": 50,
+      "mean_leak_pct": 32.4155617585485,
+      "min_leak_pct": 28.2274947662247,
+      "max_leak_pct": 35.55478018143754,
+      "n_draws_over_threshold": 50
+    }
+  ],
+  "arm_A_budget_draws": [
+    {
+      "budget": 20,
+      "S": 50,
+      "mean_leak_pct": 0.6521284019539428,
+      "min_leak_pct": 0.0,
+      "max_leak_pct": 2.2679692951849266,
+      "n_draws_over_threshold": 0,
+      "draw_source": "budget_draws_S1.json"
+    },
+    {
+      "budget": 100,
+      "S": 50,
+      "mean_leak_pct": 3.974528960223308,
+      "min_leak_pct": 0.6629448709002094,
+      "max_leak_pct": 7.955338450802513,
+      "n_draws_over_threshold": 13,
+      "draw_source": "budget_draws_S1.json"
+    },
+    {
+      "budget": 500,
+      "S": 50,
+      "mean_leak_pct": 16.845778087927428,
+      "min_leak_pct": 11.078157711095605,
+      "max_leak_pct": 22.62735519888346,
+      "n_draws_over_threshold": 50,
+      "draw_source": "budget_draws_S1.json"
+    }
+  ],
+  "separability": {
+    "gold": {
+      "n_rows": 1434,
+      "n_touching_test_positions": 1434,
+      "n_at_hamming_ge_2_from_every_test_row": 56,
+      "n_separating_rows_both_conditions": 56,
+      "n_positive_among_separating": 0
+    },
+    "SS_other": {
+      "n_rows": 28424,
+      "n_touching_test_positions": 0,
+      "n_at_hamming_ge_2_from_every_test_row": 28424,
+      "n_separating_rows_both_conditions": 0,
+      "n_positive_among_separating": 0
+    },
+    "EP": {
+      "n_rows": 107714,
+      "n_touching_test_positions": 9058,
+      "n_at_hamming_ge_2_from_every_test_row": 107613,
+      "n_separating_rows_both_conditions": 8988,
+      "n_positive_among_separating": 87
+    }
+  }
+}

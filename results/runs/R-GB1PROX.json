@@ -1,0 +1,171 @@
+{
+  "_run_id": "R-GB1PROX",
+  "_script": "pipeline/gb1_proximity.py",
+  "_commit": "de618d2-DIRTY",
+  "_dirty_files_at_start": [
+    "pipeline/gb1_proximity.py",
+    "results/numbers.json",
+    "results/runs/R-CURVE_S1.json",
+    "results/runs/R-LEAKG_S1.json"
+  ],
+  "_started": "2026-11-16T02:25:15Z",
+  "_finished": "2026-11-16T02:31:30Z",
+  "_wall_clock_seconds": 375.0,
+  "_source": "FLIP gb1 published split files (results/benchmarks/gb1_splits.zip)",
+  "_landscape_n": 8733,
+  "_n_test": 2500,
+  "_K": 96,
+  "_budget": 100,
+  "_seeds": 50,
+  "_seed_test": 20261115,
+  "_seed_base": 20261116,
+  "_positive_threshold": 3.6802852103679995,
+  "_base_rate_test": 0.0528,
+  "_label_status": "EXPLORATORY, post hoc, second landscape. Does not touch the locked confirmatory test and is not a transfer experiment.",
+  "_reading_rule_fixed_before_run": {
+    "applied": "H-family",
+    "G_family": "Written before the first execution, for the POSITIVE-MATCHED design: G1 rho>=0.70 and the curve crosses 1x; G2 rho>=0.30 otherwise; G3 rho<0.30. NOT APPLIED when positive matching is infeasible - on this landscape the first execution aborted on its own feasibility assertion, so the design it governs was never run.",
+    "H_family": "Written after that abort and before the unmatched re-run, and deliberately weaker because a rising curve here cannot separate proximity from label supply: H1 rho>=0.70, curve present but confounded, NOT counted as a replication of the mechanism; H2 rho<0.70, no curve.",
+    "disclosure": "The applied rule was fixed after the feasibility result was known. That is a deviation and is declared as one in the manuscript; the abort itself was on an assertion written before any data was seen.",
+    "G_family_outcome_if_applied": "G2 (rho = 1.0 but crosses_chance = false)"
+  },
+  "_what_this_cannot_do": "One benchmark distribution of one landscape, a fitness label rather than a selectivity one, and a far pool that sits in sparsely measured sequence space by construction. The test set is a SINGLE draw and the near/far pools are defined by it; no sensitivity analysis over draws was run, so the empty far pool is a property of this draw plus the landscape's sampling, not a quantity with an interval. CV groups are keyed on the landscape's MODAL residue at the four sites (WWGG), not on GB1's wild type (VDGV); that affects model selection only, never the test labels.",
+  "positive_matching_feasible": false,
+  "positive_concentration": [
+    {
+      "quantile": 0.95,
+      "threshold": 3.6802852103679995,
+      "near_pct": 5.796275180539719,
+      "far_pct": 0.0,
+      "far_n": 0
+    },
+    {
+      "quantile": 0.9,
+      "threshold": 2.853457782302,
+      "near_pct": 11.896617255796276,
+      "far_pct": 0.0,
+      "far_n": 0
+    },
+    {
+      "quantile": 0.8,
+      "threshold": 1.955065848584,
+      "near_pct": 23.584188521474726,
+      "far_pct": 0.0,
+      "far_n": 0
+    },
+    {
+      "quantile": 0.7,
+      "threshold": 1.4080475189719999,
+      "near_pct": 35.61383504370962,
+      "far_pct": 0.0,
+      "far_n": 0
+    },
+    {
+      "quantile": 0.6,
+      "threshold": 1.0571954659479998,
+      "near_pct": 47.814519194222726,
+      "far_pct": 0.0,
+      "far_n": 0
+    },
+    {
+      "quantile": 0.5,
+      "threshold": 0.784853487248,
+      "near_pct": 59.806157354618016,
+      "far_pct": 0.20597322348094746,
+      "far_n": 2
+    },
+    {
+      "quantile": 0.25,
+      "threshold": 0.00751599638422,
+      "near_pct": 86.50703154694033,
+      "far_pct": 14.62409886714727,
+      "far_n": 142
+    }
+  ],
+  "far_pool_median_fitness": 0.00247367630696,
+  "near_pool_median_fitness": 1.0000168945899999,
+  "far_pool_dead_pct": 25.12873326467559,
+  "near_pool_dead_pct": 3.2877232991258074,
+  "pool_sizes": {
+    "near": 5262,
+    "far": 971
+  },
+  "pool_positive_rate": {
+    "near": 5.796275180539719,
+    "far": 0.0
+  },
+  "per_cell": [
+    {
+      "gold": 0,
+      "mean_enrichment": 1.2981376262626265,
+      "mean_leak_pct": 0.0,
+      "mean_positives_in_budget": 0.0,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 2,
+      "mean_enrichment": 2.0280934343434347,
+      "mean_leak_pct": 0.564,
+      "mean_positives_in_budget": 0.14,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 5,
+      "mean_enrichment": 2.5607638888888884,
+      "mean_leak_pct": 1.4287999999999998,
+      "mean_positives_in_budget": 0.3,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 10,
+      "mean_enrichment": 2.600220959595959,
+      "mean_leak_pct": 2.7055999999999996,
+      "mean_positives_in_budget": 0.58,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 20,
+      "mean_enrichment": 3.5511363636363633,
+      "mean_leak_pct": 5.3664,
+      "mean_positives_in_budget": 0.94,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 40,
+      "mean_enrichment": 4.111426767676768,
+      "mean_leak_pct": 10.596000000000002,
+      "mean_positives_in_budget": 2.08,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 100,
+      "mean_enrichment": 4.869002525252525,
+      "mean_leak_pct": 23.447200000000002,
+      "mean_positives_in_budget": 6.3,
+      "pct_constant": 0.0
+    }
+  ],
+  "spearman_vs_gold": 1.0,
+  "spearman_ci": [
+    0.9642857142857145,
+    1.0
+  ],
+  "crosses_chance": false,
+  "thresholds": [
+    {
+      "level": 1.0,
+      "leak_pct": null,
+      "ci_lo": 0.0012244590132825784,
+      "ci_hi": 0.031786244446588785,
+      "crossed_frac": 0.003
+    },
+    {
+      "level": 2.0,
+      "leak_pct": 0.5422936216216213,
+      "ci_lo": 0.3418578499226404,
+      "ci_hi": 0.8696286003511849,
+      "crossed_frac": 1.0
+    }
+  ],
+  "verdict": "H1 CURVE PRESENT BUT CONFOUNDED - proximity and positive supply cannot be separated on this landscape, so this is not a replication of the mechanism"
+}

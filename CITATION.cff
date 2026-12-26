@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Dynamic Train-Test Sequence Proximity in Low-Budget Protein Fitness Prediction"
+message: "If you use this code, CLI, or analysis artifacts in your research, please cite this repository."
+type: software
+license: MIT
+repository-code: "https://github.com/AI-WFox/protein-proximity-audit"
+authors:
+  - family-names: Pham
+    given-names: "Tam K."
+    orcid: "https://orcid.org/0009-0003-0615-0261"
+    affiliation: "Faculty of Information Technology, University of Science, Ho Chi Minh City, Vietnam; Vietnam National University, Ho Chi Minh City, Vietnam"
+  - family-names: Bui
+    given-names: "Ngan Yen N."
+    orcid: "https://orcid.org/0009-0002-8815-863X"
+    affiliation: "Faculty of Biology and Biotechnology, University of Science, Ho Chi Minh City, Vietnam; Vietnam National University, Ho Chi Minh City, Vietnam"
+  - family-names: Le
+    given-names: Tung
+    orcid: "https://orcid.org/0000-0002-9900-7047"
+    email: "lttung@fit.hcmus.edu.vn"
+    affiliation: "Faculty of Information Technology, University of Science, Ho Chi Minh City, Vietnam; Vietnam National University, Ho Chi Minh City, Vietnam"
+keywords:
+  - protein engineering
+  - deep mutational scanning
+  - directed evolution
+  - sequence proximity
+  - ProteinGym
+  - machine learning

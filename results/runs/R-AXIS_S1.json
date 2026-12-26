@@ -1,0 +1,72 @@
+{
+  "_run_id": "R-AXIS_S1",
+  "_script": "pipeline/run_axis_sensitivity.py",
+  "_commit": "70206ca",
+  "_dirty_files_at_start": [],
+  "_generated_at": "2026-11-17T11:05:23Z",
+  "_wall_clock_seconds": 0.069,
+  "_threads": {
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "NUMEXPR_NUM_THREADS": null,
+    "JOBLIB_MULTIPROCESSING": null
+  },
+  "_python": "3.12.12",
+  "_numpy": "2.5.4",
+  "_pandas": "3.1.1",
+  "_label_status": "EXPLORATORY, post hoc",
+  "_label_reason": "The protocol (section P7) named the signed-area statistic but not its x axis. The log10 axis was chosen in code; this sensitivity analysis was written after the result on that axis was known, so it is post hoc and is not called pre-registered anywhere.",
+  "_question": "Does the sign of the signed area, and its permutation p, survive replacing the log10 budget axis with a linear one?",
+  "_held_fixed": "Per-seed inputs, seed pairing, arm contrast B - A, the three budgets, the trapezoid rule, the sign-flip permutation test, 10000 permutations and generator seed 99. Only x changes.",
+  "_inputs": {
+    "results/runs/R-A_S1_per_seed.csv": "2809ad839237a9727a45dc5f72b94caca973d744e176497697e83b88ef91a57d",
+    "results/runs/R-BCD_S1_per_seed.csv": "5e7df7633483cda1661796c8c20819d9a90a2b9d83a022cddd0064970717a3d0"
+  },
+  "split_id": "S1-J70-01",
+  "budgets": [
+    20,
+    100,
+    500
+  ],
+  "n_seeds_paired": 50,
+  "contrast": "B - A, precision_at_K",
+  "reproduction_check": {
+    "published_log10_area": -0.013906590711268702,
+    "recomputed_log10_area": -0.013906590711268702,
+    "absolute_difference": 0.0,
+    "tolerance": 1e-12,
+    "PASS": true,
+    "why": "Reproducing the published log10 figure from the same inputs is what makes the linear figure a change of axis rather than a different analysis."
+  },
+  "axes": {
+    "log10_budget_AS_REGISTERED_IN_CODE": {
+      "observed_mean_area": -0.013906590711268702,
+      "p_permutation_two_sided": 0.009,
+      "sign": "negative",
+      "significant_at_0.05": true,
+      "per_seed_area_sd": 0.03584080285969502,
+      "interval_widths_on_this_axis": [
+        0.6989700043360187,
+        0.6989700043360187
+      ]
+    },
+    "linear_budget": {
+      "observed_mean_area": -8.958333333333332,
+      "p_permutation_two_sided": 0.0003,
+      "sign": "negative",
+      "significant_at_0.05": true,
+      "per_seed_area_sd": 16.431860005569373,
+      "interval_widths_on_this_axis": [
+        80.0,
+        400.0
+      ]
+    }
+  },
+  "finding": {
+    "sign_holds": true,
+    "both_significant_at_0.05": true,
+    "p_is_unchanged": false,
+    "statement": "The sign of the signed area is the same on both axes and both are significant at 0.05, so the direction of the secondary result does not rest on the choice of axis. The permutation p is NOT the same: the trapezoid weights each budget interval by its width, so a linear axis gives the 100-500 interval five times the weight it carries on a log10 axis, which changes the statistic's scale and its position in the permutation null. An earlier version of Methods and of deviation 12 claimed the p value was unchanged; that was wrong, and wrong in the direction that made the result look more robust than it is."
+  }
+}

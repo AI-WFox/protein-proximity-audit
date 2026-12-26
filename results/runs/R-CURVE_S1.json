@@ -1,0 +1,116 @@
+{
+  "_run_id": "R-CURVE_S1",
+  "_script": "pipeline/design_curve.py",
+  "_commit": "bcc95aa-DIRTY",
+  "_dirty_files_at_start": [
+    "checks/build_numbers.py",
+    "paper/make_pdf.py",
+    "paper/manuscript_v01/40_results.md",
+    "paper/manuscript_v01/50_discussion.md",
+    "paper/manuscript_v01/abstract.md",
+    "pipeline/design_curve.py",
+    "results/numbers.json",
+    "results/runs/R-GB1DRAW.json",
+    "results/runs/R-GB1DRAW_per_draw.csv"
+  ],
+  "_started": "2026-11-16T11:47:03Z",
+  "_finished": "2026-11-16T11:47:04Z",
+  "_wall_clock_seconds": 0.8,
+  "_inputs": [
+    "R-MECHPOS_S1_per_seed.csv",
+    "R-A_S1_per_seed.csv",
+    "R-LEAKG_S1.json"
+  ],
+  "_label_status": "EXPLORATORY, post hoc. Inverts the positive-matched sweep into a planning threshold and tests whether one relation covers both routes to proximity. Does not touch the locked confirmatory test.",
+  "_reading_rule_fixed_before_run": "C1 if all three placement intervals cover zero; C2 if any excludes zero. Both reported.",
+  "_what_this_cannot_do": "Seven composition levels on one protein and one ligand pair. The two routes come from different seed streams and are resampled independently, so the placement intervals are not paired. No model is fitted here.",
+  "id": "R-CURVE_S1",
+  "n_boot": 2000,
+  "seed_base": 20261115,
+  "n_seeds": 50,
+  "curve": [
+    {
+      "gold": 0,
+      "leak_pct": 0.0,
+      "enrichment": 0.8342808219178083
+    },
+    {
+      "gold": 2,
+      "leak_pct": 0.7969295184926728,
+      "enrichment": 0.9160730593607308
+    },
+    {
+      "gold": 5,
+      "leak_pct": 2.006978367062107,
+      "enrichment": 0.9733276255707763
+    },
+    {
+      "gold": 10,
+      "leak_pct": 4.067341242149337,
+      "enrichment": 1.0632990867579912
+    },
+    {
+      "gold": 20,
+      "leak_pct": 7.829727843684578,
+      "enrichment": 1.2759589041095891
+    },
+    {
+      "gold": 40,
+      "leak_pct": 15.059316120027914,
+      "enrichment": 2.1265981735159816
+    },
+    {
+      "gold": 100,
+      "leak_pct": 32.60886252616887,
+      "enrichment": 3.5007077625570777
+    }
+  ],
+  "n_nonmonotone_resamples": 1822,
+  "thresholds": [
+    {
+      "level": 1.0,
+      "leak_pct": 2.6177806074530583,
+      "ci_lo": 0.3457558150596496,
+      "ci_hi": 5.948585750323547,
+      "crossed_frac": 1.0
+    },
+    {
+      "level": 2.0,
+      "leak_pct": 13.983357480478723,
+      "ci_lo": 10.938721751509135,
+      "ci_hi": 18.44323122403517,
+      "crossed_frac": 1.0
+    }
+  ],
+  "placement": [
+    {
+      "budget": 20,
+      "leak_pct": 0.6521284019539428,
+      "arm_A_enrichment": 0.8097431506849314,
+      "curve_enrichment": 0.9012115100880457,
+      "diff": -0.09146835940311426,
+      "ci_lo": -0.3332225019760418,
+      "ci_hi": 0.12313238719257995
+    },
+    {
+      "budget": 100,
+      "leak_pct": 3.974528960223308,
+      "arm_A_enrichment": 1.3086757990867581,
+      "curve_enrichment": 1.0592461809703877,
+      "diff": 0.24942961811637043,
+      "ci_lo": -0.24698721560699194,
+      "ci_hi": 0.7595714346342776
+    },
+    {
+      "budget": 500,
+      "leak_pct": 16.845778087927428,
+      "arm_A_enrichment": 3.517066210045662,
+      "curve_enrichment": 2.266476120429126,
+      "diff": 1.2505900896165358,
+      "ci_lo": 0.3165202011394055,
+      "ci_hi": 2.1644795653065194
+    }
+  ],
+  "pct_nonmonotone_resamples": 91.1,
+  "verdict": "C2"
+}

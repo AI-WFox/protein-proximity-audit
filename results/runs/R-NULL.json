@@ -1,0 +1,196 @@
+{
+ "_run_id": "R-NULL",
+ "_script": "pipeline/run_null.py",
+ "_commit": "a8c4c8e-DIRTY",
+ "_dirty_files_at_start": [
+  "checks/labels.json",
+  "interval_calibration.csv",
+  "pipeline/README.md",
+  "pipeline/arms.py",
+  "pipeline/run_null.py",
+  "power_curve.png",
+  "power_sensitivity_rho.csv",
+  "power_simulation_results.csv",
+  "results/numbers.json",
+  "_headings.txt",
+  "_listing.txt",
+  "results/registry/"
+ ],
+ "_started": "2026-11-09T05:39:23Z",
+ "_finished": "2026-11-09T06:15:54Z",
+ "_split": "S1-J70-01",
+ "_split_hash": "a9bdeb4e66db7f30c46acdeb91554f5c5afc73c766e73720da7ee2e0c77ee357",
+ "_label_version": "hoA-margin-log10(2) @ 4f178d6",
+ "_permutation_seed": 777,
+ "_seeds": 50,
+ "_budgets": [
+  0,
+  20,
+  100,
+  500
+ ],
+ "_K": 96,
+ "_base_rate_test_permuted": 0.025471039776692253,
+ "_n_bootstrap": 10000,
+ "gate_a_enrichment_contains_1x": true,
+ "gate_b_interval_type1_in_4_6pct": true,
+ "gate_b_source": "power_simulation_results.csv · cot type1_at_ratio1 · 20.000 lan lap",
+ "gate_b_range_measured": [
+  0.0444,
+  0.0528
+ ],
+ "PASS": true,
+ "per_arm": [
+  {
+   "budget": 0,
+   "arm": "B",
+   "S": 50,
+   "mean_enrichment": 0.9815068493150686,
+   "ci_lo": 0.8015639269406393,
+   "ci_hi": 1.1696289954337902,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.025,
+   "mean_R2": -0.06725739429683321
+  },
+  {
+   "budget": 0,
+   "arm": "C",
+   "S": 50,
+   "mean_enrichment": 0.9242522831050229,
+   "ci_lo": 0.7688470319634705,
+   "ci_hi": 1.0878367579908677,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.023541666666666666,
+   "mean_R2": -0.16852062034637896
+  },
+  {
+   "budget": 20,
+   "arm": "A",
+   "S": 50,
+   "mean_enrichment": 1.030582191780822,
+   "ci_lo": 0.8669977168949772,
+   "ci_hi": 1.1941666666666668,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.02625,
+   "mean_R2": -0.0938270008475665
+  },
+  {
+   "budget": 20,
+   "arm": "B",
+   "S": 50,
+   "mean_enrichment": 1.0224029680365299,
+   "ci_lo": 0.8669977168949772,
+   "ci_hi": 1.1778082191780823,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.026041666666666664,
+   "mean_R2": -0.07414669343819408
+  },
+  {
+   "budget": 20,
+   "arm": "C",
+   "S": 50,
+   "mean_enrichment": 0.9324315068493152,
+   "ci_lo": 0.7770262557077625,
+   "ci_hi": 1.09601598173516,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.02375,
+   "mean_R2": -0.16843917944922457
+  },
+  {
+   "budget": 100,
+   "arm": "A",
+   "S": 50,
+   "mean_enrichment": 0.956969178082192,
+   "ci_lo": 0.7852054794520548,
+   "ci_hi": 1.136912100456621,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.024375000000000004,
+   "mean_R2": -0.10634459491399628
+  },
+  {
+   "budget": 100,
+   "arm": "B",
+   "S": 50,
+   "mean_enrichment": 0.8588184931506849,
+   "ci_lo": 0.6952340182648402,
+   "ci_hi": 1.030582191780822,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.021875,
+   "mean_R2": -0.07359206664110764
+  },
+  {
+   "budget": 100,
+   "arm": "C",
+   "S": 50,
+   "mean_enrichment": 0.9242522831050229,
+   "ci_lo": 0.7688470319634705,
+   "ci_hi": 1.0878367579908674,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.02354166666666667,
+   "mean_R2": -0.16803691240062896
+  },
+  {
+   "budget": 500,
+   "arm": "A",
+   "S": 50,
+   "mean_enrichment": 1.0387614155251144,
+   "ci_lo": 0.8749724600456621,
+   "ci_hi": 1.210525114155251,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.02645833333333333,
+   "mean_R2": -0.06996532862102796
+  },
+  {
+   "budget": 500,
+   "arm": "B",
+   "S": 50,
+   "mean_enrichment": 1.0387614155251144,
+   "ci_lo": 0.8506392694063929,
+   "ci_hi": 1.2268835616438358,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.02645833333333333,
+   "mean_R2": -0.06111179818366363
+  },
+  {
+   "budget": 500,
+   "arm": "C",
+   "S": 50,
+   "mean_enrichment": 0.9733276255707765,
+   "ci_lo": 0.8097431506849315,
+   "ci_hi": 1.1532705479452054,
+   "contains_1x": true,
+   "mean_precision_at_K": 0.02479166666666667,
+   "mean_R2": -0.1669149409862466
+  }
+ ],
+ "confirmatory_contrast_B_minus_A": {
+  "20": {
+   "S": 50,
+   "mean": -0.008179223744292259,
+   "sd": 0.6531370390308473,
+   "se": 0.09236752586856298,
+   "lo": -0.19379871644465083,
+   "hi": 0.17744026895606632,
+   "outcome": "khong ket luan duoc"
+  },
+  "100": {
+   "S": 50,
+   "mean": -0.09815068493150689,
+   "sd": 0.8285365718353214,
+   "se": 0.11717276568116215,
+   "lo": -0.33361817331031707,
+   "hi": 0.13731680344730332,
+   "outcome": "khong ket luan duoc"
+  },
+  "500": {
+   "S": 50,
+   "mean": 1.7763568394002505e-17,
+   "sd": 0.9776042221325263,
+   "se": 0.13825411495730186,
+   "lo": -0.277832045849413,
+   "hi": 0.277832045849413,
+   "outcome": "khong ket luan duoc"
+  }
+ },
+ "representation_note": "one-hot TUONG DOI VOI WT, 21 ky tu, cot alignment-voi-WT; HistGB dung ma hoa thu tu phan loai 194 cot vi sklearn khong nhan ma tran thua — xem pipeline/arms.py quyet dinh cai dat (III)"
+}

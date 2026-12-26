@@ -1,0 +1,10 @@
+# Preserve exact byte digests for checksum-verified archived run artifacts
+results/runs/* -text
+results/runs/SHA256SUMS.txt text eol=lf
+
+# Normalize code, docs, and workflows to LF across platforms
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf
+requirements.txt text eol=lf

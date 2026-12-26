@@ -1,0 +1,237 @@
+{
+  "_run_id": "R-GATE_ABLATION_S1",
+  "_script": "pipeline/run_gate_ablation.py",
+  "_commit": "4548619",
+  "_dirty_files_at_start": [],
+  "_started": "2026-11-19T17:36:32Z",
+  "_finished": "2026-11-19T18:07:50Z",
+  "_wall_clock_seconds": 1877.2,
+  "_split": "S1-J70-01",
+  "_draws_from": "results/runs/budget_draws_S1.json",
+  "_seeds": 50,
+  "_budgets": [
+    20,
+    100,
+    500
+  ],
+  "_base_rate_test": 0.025471039776692253,
+  "_qc_passing_counts": {
+    "source_usable": 40658,
+    "source_total": 107714,
+    "test_usable": 2451,
+    "test_total": 5732,
+    "pool_usable": 9729,
+    "pool_total": 16544
+  },
+  "_label_status": "EXPLORATORY, post hoc QC-gate and binary-target ablation on frozen S1. Does not touch the locked confirmatory test.",
+  "source_only_b0": {
+    "G_qc_reg_joint_b0": {
+      "precision_at_K": 0.020833333333333332,
+      "enrichment_at_K": 0.8179223744292238,
+      "R2_all_test": -0.009440977498055947,
+      "R2_qc_test": -0.001341372958371334,
+      "spearman_all_test": 0.09627843658365495,
+      "spearman_qc_test": 0.15690237791773443,
+      "constant_score": false
+    },
+    "G_binary_joint_b0": {
+      "precision_at_K": 0.03125,
+      "enrichment_at_K": 1.2268835616438356,
+      "R2_all_test": -1.3109319560511952,
+      "R2_qc_test": -1.9722536749160189,
+      "spearman_all_test": 0.1003804057540305,
+      "spearman_qc_test": 0.14411975378474792,
+      "constant_score": false
+    }
+  },
+  "summary": {
+    "G_binary_A": {
+      "b20": {
+        "mean_precision": 0.02145833333333333,
+        "mean_enrichment": 0.8424600456621004,
+        "sd_enrichment": 0.3025613432832529,
+        "mean_r2_all_test": -0.06174382325838472,
+        "mean_r2_qc_test": -0.10763084385786158,
+        "mean_spearman_qc_test": 0.0012798746167459697,
+        "pct_constant": 92.0,
+        "mean_n_budget_used": 20.0,
+        "vs_arm_A_precision": {
+          "mean_diff": 0.0008333333333333337,
+          "ci_lo": -0.0023785711466636703,
+          "ci_hi": 0.004045237813330338
+        }
+      },
+      "b100": {
+        "mean_precision": 0.027499999999999997,
+        "mean_enrichment": 1.0796575342465753,
+        "sd_enrichment": 1.0891155396835348,
+        "mean_r2_all_test": -0.057044791016902054,
+        "mean_r2_qc_test": -0.09745680997344429,
+        "mean_spearman_qc_test": 0.02310404631520309,
+        "pct_constant": 56.00000000000001,
+        "mean_n_budget_used": 100.0,
+        "vs_arm_A_precision": {
+          "mean_diff": -0.005833333333333334,
+          "ci_lo": -0.014847610826279403,
+          "ci_hi": 0.003180944159612735
+        }
+      },
+      "b500": {
+        "mean_precision": 0.06958333333333332,
+        "mean_enrichment": 2.7318607305936076,
+        "sd_enrichment": 2.6791146436165625,
+        "mean_r2_all_test": -0.16763304419463368,
+        "mean_r2_qc_test": -0.27583781636084126,
+        "mean_spearman_qc_test": 0.09402894429253278,
+        "pct_constant": 4.0,
+        "mean_n_budget_used": 500.0,
+        "vs_arm_A_precision": {
+          "mean_diff": -0.019999999999999997,
+          "ci_lo": -0.03914666007626977,
+          "ci_hi": -0.0008533399237302258
+        }
+      }
+    },
+    "G_binary_joint": {
+      "b20": {
+        "mean_precision": 0.04312499999999999,
+        "mean_enrichment": 1.6930993150684932,
+        "sd_enrichment": 1.3142194612565958,
+        "mean_r2_all_test": -1.236934813371193,
+        "mean_r2_qc_test": -1.8240216710340482,
+        "mean_spearman_qc_test": 0.14381234118072458,
+        "pct_constant": 0.0,
+        "mean_n_budget_used": 20.0,
+        "vs_arm_A_precision": {
+          "mean_diff": 0.0225,
+          "ci_lo": 0.012684067916962414,
+          "ci_hi": 0.03231593208303758
+        }
+      },
+      "b100": {
+        "mean_precision": 0.04916666666666667,
+        "mean_enrichment": 1.9302968036529682,
+        "sd_enrichment": 1.6463273073458042,
+        "mean_r2_all_test": -1.0395345806838454,
+        "mean_r2_qc_test": -1.4497958280621033,
+        "mean_spearman_qc_test": 0.1430448323672958,
+        "pct_constant": 0.0,
+        "mean_n_budget_used": 100.0,
+        "vs_arm_A_precision": {
+          "mean_diff": 0.015833333333333335,
+          "ci_lo": 0.0035726779113297996,
+          "ci_hi": 0.02809398875533687
+        }
+      },
+      "b500": {
+        "mean_precision": 0.09145833333333334,
+        "mean_enrichment": 3.5906792237442926,
+        "sd_enrichment": 3.2573548859449195,
+        "mean_r2_all_test": -0.8968421143060216,
+        "mean_r2_qc_test": -1.250612284368411,
+        "mean_spearman_qc_test": 0.1511046383246035,
+        "pct_constant": 0.0,
+        "mean_n_budget_used": 500.0,
+        "vs_arm_A_precision": {
+          "mean_diff": 0.0018750000000000027,
+          "ci_lo": -0.017391321755502516,
+          "ci_hi": 0.02114132175550252
+        }
+      }
+    },
+    "G_qc_reg_A": {
+      "b20": {
+        "mean_precision": 0.02375,
+        "mean_enrichment": 0.932431506849315,
+        "sd_enrichment": 0.5960294167442879,
+        "mean_r2_all_test": -0.238309744187943,
+        "mean_r2_qc_test": -0.4188923120104555,
+        "mean_spearman_qc_test": 0.00016788714052617476,
+        "pct_constant": 24.0,
+        "mean_n_budget_used": 11.46,
+        "vs_arm_A_precision": {
+          "mean_diff": 0.0031250000000000006,
+          "ci_lo": -0.0014003558826986497,
+          "ci_hi": 0.007650355882698651
+        }
+      },
+      "b100": {
+        "mean_precision": 0.035,
+        "mean_enrichment": 1.3741095890410961,
+        "sd_enrichment": 1.196631381282922,
+        "mean_r2_all_test": -0.18252965494652937,
+        "mean_r2_qc_test": -0.31315130702234073,
+        "mean_spearman_qc_test": -0.009306231209900585,
+        "pct_constant": 0.0,
+        "mean_n_budget_used": 59.82,
+        "vs_arm_A_precision": {
+          "mean_diff": 0.0016666666666666679,
+          "ci_lo": -0.008524722528064584,
+          "ci_hi": 0.011858055861397918
+        }
+      },
+      "b500": {
+        "mean_precision": 0.07854166666666666,
+        "mean_enrichment": 3.083567351598173,
+        "sd_enrichment": 2.8790284292158437,
+        "mean_r2_all_test": -0.16871247040923162,
+        "mean_r2_qc_test": -0.26775822915131814,
+        "mean_spearman_qc_test": 0.019538456450123157,
+        "pct_constant": 0.0,
+        "mean_n_budget_used": 294.52,
+        "vs_arm_A_precision": {
+          "mean_diff": -0.011041666666666667,
+          "ci_lo": -0.029586345256089927,
+          "ci_hi": 0.0075030119227565955
+        }
+      }
+    },
+    "G_qc_reg_joint": {
+      "b20": {
+        "mean_precision": 0.039375,
+        "mean_enrichment": 1.5458732876712327,
+        "sd_enrichment": 0.3435552166227734,
+        "mean_r2_all_test": -0.01928939990513966,
+        "mean_r2_qc_test": -0.02577364059658833,
+        "mean_spearman_qc_test": 0.1383522917262247,
+        "pct_constant": 0.0,
+        "mean_n_budget_used": 11.46,
+        "vs_arm_A_precision": {
+          "mean_diff": 0.01875,
+          "ci_lo": 0.01570033828923963,
+          "ci_hi": 0.02179966171076037
+        }
+      },
+      "b100": {
+        "mean_precision": 0.04229166666666666,
+        "mean_enrichment": 1.6603824200913244,
+        "sd_enrichment": 1.1667357826656537,
+        "mean_r2_all_test": -0.03031250956976866,
+        "mean_r2_qc_test": -0.04261522625819512,
+        "mean_spearman_qc_test": 0.1359756868881182,
+        "pct_constant": 0.0,
+        "mean_n_budget_used": 59.82,
+        "vs_arm_A_precision": {
+          "mean_diff": 0.008958333333333332,
+          "ci_lo": -0.0013837456364326674,
+          "ci_hi": 0.019300412303099333
+        }
+      },
+      "b500": {
+        "mean_precision": 0.06958333333333333,
+        "mean_enrichment": 2.731860730593607,
+        "sd_enrichment": 2.977213596693511,
+        "mean_r2_all_test": -0.12292267114476087,
+        "mean_r2_qc_test": -0.20327307243565648,
+        "mean_spearman_qc_test": 0.12328654768999339,
+        "pct_constant": 0.0,
+        "mean_n_budget_used": 294.52,
+        "vs_arm_A_precision": {
+          "mean_diff": -0.019999999999999997,
+          "ci_lo": -0.03614660023176913,
+          "ci_hi": -0.003853399768230858
+        }
+      }
+    }
+  }
+}

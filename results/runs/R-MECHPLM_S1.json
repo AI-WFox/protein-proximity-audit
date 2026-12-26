@@ -1,0 +1,404 @@
+{
+  "_run_id": "R-MECHPLM_S1",
+  "_script": "pipeline/run_mechanism_plm.py",
+  "_commit": "f8e6481",
+  "_dirty_files_at_start": [],
+  "_started": "2026-11-13T16:12:56Z",
+  "_finished": "2026-11-13T17:38:47Z",
+  "_wall_clock_seconds": 5151.5,
+  "_split_test_from": "S1-J70-01",
+  "_split_hash": "a9bdeb4e66db7f30c46acdeb91554f5c5afc73c766e73720da7ee2e0c77ee357",
+  "_label_version": "hoA-margin-log10(2) @ 4f178d6",
+  "_K": 96,
+  "_budget": 100,
+  "_seeds": 50,
+  "_seed_base": 20261112,
+  "_base_rate_test": 0.025471039776692253,
+  "_n_positive_test": 146,
+  "_n_test": 5732,
+  "_n_embedded": 47475,
+  "_representation": {
+    "kind": "frozen ESM-2 mean-pooled final-layer embedding",
+    "checkpoint": "esm2_t12_35M_UR50D",
+    "hf_repo": "facebook/esm2_t12_35M_UR50D",
+    "pooling": "mean over residues, BOS/EOS/padding excluded",
+    "scaling": "StandardScaler fit on the 100 training rows only",
+    "dimension": 480,
+    "from_cache": false,
+    "n_parameters": 33501394,
+    "n_layers": 12,
+    "hidden_size": 480,
+    "weight_file": "huggingface/hub/models--facebook--esm2_t12_35M_UR50D/snapshots/6fbf070e65b0b7291e7bbcd451118c216cff79d8/model.safetensors",
+    "weight_sha256": "e35647818e0e064351d4531ed480d225a002567b4b2b93ad3a9246d753150fc0",
+    "cache_sha256": "b1eb23edbb87f72d64889418c4d61f598ba2e5b08f4b817de31c5a423c3f018c",
+    "embed_seconds": 5039.5,
+    "resumed_from_row": null
+  },
+  "_label_status": "EXPLORATORY, post hoc \u2014 re-measures R-MECH_S1 with a different representation. Does not touch the locked confirmatory test (\u00a7P7) and changes no number already in the manuscript.",
+  "_question": "Is the dependence of ranking on position overlap a fact about the landscape, or arithmetic about one-hot encoding relative to wild type?",
+  "_reading_rule_fixed_before_run": {
+    "primary_quantity": "Spearman of mean enrichment@96 against g, SS_other series",
+    "R1_trend_survives": "spearman >= 0.7",
+    "R2_trend_dies": "spearman <= 0.3 (requires rewriting the claim)",
+    "R3_does_not_resolve": "at or below 1x across all g, or constant score in a majority of cells \u2014 claim neither reading",
+    "partial": "between 0.3 and 0.7 \u2014 report, do not bin"
+  },
+  "_choices_not_covered_by_protocol": [
+    "checkpoint: the \u00a7P6 checkpoint via the declared HF channel; identity checked against \u00a7R3 (layers, hidden size, parameter count) with abort on mismatch",
+    "pooling: mean over residues excluding BOS/EOS \u2014 the field default, untuned",
+    "scaling: StandardScaler fit on train only (one-hot needs none; embeddings do)",
+    "sequence input: consumed as stored, not projected onto the 194 wild-type columns \u2014 a difference that favours the embedding arm"
+  ],
+  "_deviations_from_protocol": [
+    "budgets drawn by ROW rather than by cluster (\u00a7P5), as in run_mechanism.py",
+    "at g = 100 the fillers coincide \u2014 run once, filler '-'",
+    "EP rows have no cluster ids, so each forms its own CV group"
+  ],
+  "VERDICT": "PARTIAL \u2014 Spearman +0.6429 falls between the pre-fixed thresholds 0.3 and 0.7. It neither confirms nor refutes; report the number and do not round it into a bin.",
+  "trend_vs_gold": {
+    "SS_other": {
+      "gold_levels": [
+        0,
+        2,
+        5,
+        10,
+        20,
+        40,
+        100
+      ],
+      "mean_enrichment": [
+        0.8833561643835618,
+        0.8179223744292239,
+        0.7115924657534246,
+        0.6625171232876713,
+        0.9324315068493152,
+        1.0551198630136986,
+        2.2247488584474886
+      ],
+      "spearman_vs_gold": 0.642857142857143
+    },
+    "EP": {
+      "gold_levels": [
+        0,
+        2,
+        5,
+        10,
+        20,
+        40,
+        100
+      ],
+      "mean_enrichment": [
+        0.9487899543378997,
+        0.891535388127854,
+        0.8833561643835617,
+        0.7443093607305938,
+        0.8669977168949772,
+        1.3250342465753426,
+        2.2247488584474886
+      ],
+      "spearman_vs_gold": 0.3214285714285715
+    }
+  },
+  "fraction_constant_score": 0.0,
+  "per_cell": [
+    {
+      "gold": 0,
+      "filler": "EP",
+      "S": 50,
+      "mean_enrichment": 0.9487899543378997,
+      "sd_enrichment": 0.8877224636545321,
+      "se_enrichment": 0.12554291477234963,
+      "mean_precision_at_K": 0.024166666666666666,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 47,
+        "Ridge": 3
+      }
+    },
+    {
+      "gold": 0,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_enrichment": 0.8833561643835618,
+      "sd_enrichment": 0.8440459414506621,
+      "se_enrichment": 0.11936612176654937,
+      "mean_precision_at_K": 0.0225,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 50
+      }
+    },
+    {
+      "gold": 2,
+      "filler": "EP",
+      "S": 50,
+      "mean_enrichment": 0.891535388127854,
+      "sd_enrichment": 0.7558503780810725,
+      "se_enrichment": 0.10689338558070842,
+      "mean_precision_at_K": 0.022708333333333334,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 47,
+        "Ridge": 3
+      }
+    },
+    {
+      "gold": 2,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_enrichment": 0.8179223744292239,
+      "sd_enrichment": 0.6609810942206933,
+      "se_enrichment": 0.0934768427919113,
+      "mean_precision_at_K": 0.02083333333333333,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 49,
+        "Ridge": 1
+      }
+    },
+    {
+      "gold": 5,
+      "filler": "EP",
+      "S": 50,
+      "mean_enrichment": 0.8833561643835617,
+      "sd_enrichment": 0.815247232759957,
+      "se_enrichment": 0.11529336932562666,
+      "mean_precision_at_K": 0.022500000000000006,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 48,
+        "Ridge": 2
+      }
+    },
+    {
+      "gold": 5,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_enrichment": 0.7115924657534246,
+      "sd_enrichment": 0.6227467150777132,
+      "se_enrichment": 0.08806968503861956,
+      "mean_precision_at_K": 0.018125,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 50
+      }
+    },
+    {
+      "gold": 10,
+      "filler": "EP",
+      "S": 50,
+      "mean_enrichment": 0.7443093607305938,
+      "sd_enrichment": 0.6946691965534724,
+      "se_enrichment": 0.09824105991287418,
+      "mean_precision_at_K": 0.018958333333333334,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 46,
+        "Ridge": 4
+      }
+    },
+    {
+      "gold": 10,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_enrichment": 0.6625171232876713,
+      "sd_enrichment": 0.5777089148386761,
+      "se_enrichment": 0.08170037824686992,
+      "mean_precision_at_K": 0.016875,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 49,
+        "Ridge": 1
+      }
+    },
+    {
+      "gold": 20,
+      "filler": "EP",
+      "S": 50,
+      "mean_enrichment": 0.8669977168949772,
+      "sd_enrichment": 0.769056544971915,
+      "se_enrichment": 0.10876101961310762,
+      "mean_precision_at_K": 0.022083333333333333,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 49,
+        "Ridge": 1
+      }
+    },
+    {
+      "gold": 20,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_enrichment": 0.9324315068493152,
+      "sd_enrichment": 0.9672143375754012,
+      "se_enrichment": 0.13678476339208415,
+      "mean_precision_at_K": 0.023749999999999997,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 46,
+        "Ridge": 4
+      }
+    },
+    {
+      "gold": 40,
+      "filler": "EP",
+      "S": 50,
+      "mean_enrichment": 1.3250342465753426,
+      "sd_enrichment": 1.1163538237186585,
+      "se_enrichment": 0.15787627179099903,
+      "mean_precision_at_K": 0.033749999999999995,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 47,
+        "Ridge": 3
+      }
+    },
+    {
+      "gold": 40,
+      "filler": "SS_other",
+      "S": 50,
+      "mean_enrichment": 1.0551198630136986,
+      "sd_enrichment": 0.9277679659418809,
+      "se_enrichment": 0.13120620401703076,
+      "mean_precision_at_K": 0.026874999999999996,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 47,
+        "Ridge": 3
+      }
+    },
+    {
+      "gold": 100,
+      "filler": "-",
+      "S": 50,
+      "mean_enrichment": 2.2247488584474886,
+      "sd_enrichment": 1.6045818086853145,
+      "se_enrichment": 0.22692213557799226,
+      "mean_precision_at_K": 0.056666666666666664,
+      "n_constant_score": 0,
+      "model_counts": {
+        "kNN": 48,
+        "Ridge": 2
+      }
+    }
+  ],
+  "paired_vs_onehot_by_seed": {
+    "g=0,SS_other": {
+      "S": 50,
+      "mean": 0.09815068493150686,
+      "sd": 0.8568887626904638,
+      "se": 0.12118237096419544,
+      "lo": -0.14537440693474962,
+      "hi": 0.34167577679776334,
+      "outcome": "khong ket luan duoc"
+    },
+    "g=0,EP": {
+      "S": 50,
+      "mean": 0.06543378995433788,
+      "sd": 1.081567870510567,
+      "se": 0.1529567951103031,
+      "lo": -0.24194439784997793,
+      "hi": 0.3728119777586537,
+      "outcome": "khong ket luan duoc"
+    },
+    "g=2,SS_other": {
+      "S": 50,
+      "mean": 0.12268835616438359,
+      "sd": 0.8984618176531376,
+      "se": 0.12706168877994498,
+      "lo": -0.1326516671956159,
+      "hi": 0.37802837952438306,
+      "outcome": "khong ket luan duoc"
+    },
+    "g=2,EP": {
+      "S": 50,
+      "mean": -0.2535559360730593,
+      "sd": 1.0863855686109452,
+      "se": 0.15363812050960052,
+      "lo": -0.5623032985282304,
+      "hi": 0.055191426382111775,
+      "outcome": "khong ket luan duoc"
+    },
+    "g=5,SS_other": {
+      "S": 50,
+      "mean": -0.6298002283105023,
+      "sd": 1.3879865256916377,
+      "se": 0.19629093690242264,
+      "lo": -1.0242616343825088,
+      "hi": -0.23533882223849578,
+      "outcome": "thua co y nghia"
+    },
+    "g=5,EP": {
+      "S": 50,
+      "mean": -0.1635844748858447,
+      "sd": 1.1268225326567927,
+      "se": 0.1593567708070836,
+      "lo": -0.48382389536863957,
+      "hi": 0.15665494559695015,
+      "outcome": "khong ket luan duoc"
+    },
+    "g=10,SS_other": {
+      "S": 50,
+      "mean": -1.0878367579908679,
+      "sd": 1.9281546161711205,
+      "se": 0.27268224085414877,
+      "lo": -1.6358122368162762,
+      "hi": -0.5398612791654596,
+      "outcome": "thua co y nghia"
+    },
+    "g=10,EP": {
+      "S": 50,
+      "mean": -0.6134417808219179,
+      "sd": 1.6509028342550465,
+      "se": 0.23347291783636684,
+      "lo": -1.0826231750461903,
+      "hi": -0.14426038659764562,
+      "outcome": "thua co y nghia"
+    },
+    "g=20,SS_other": {
+      "S": 50,
+      "mean": -0.9242522831050227,
+      "sd": 2.0336081310017815,
+      "se": 0.28759561994149213,
+      "lo": -1.5021973192462772,
+      "hi": -0.34630724696376813,
+      "outcome": "thua co y nghia"
+    },
+    "g=20,EP": {
+      "S": 50,
+      "mean": -0.654337899543379,
+      "sd": 1.6211731991404221,
+      "se": 0.22926851251801633,
+      "lo": -1.1150702249530395,
+      "hi": -0.19360557413371832,
+      "outcome": "thua co y nghia"
+    },
+    "g=40,SS_other": {
+      "S": 50,
+      "mean": -1.4722602739726027,
+      "sd": 2.2687399766154526,
+      "se": 0.32084828444275915,
+      "lo": -2.11702904126417,
+      "hi": -0.8274915066810354,
+      "outcome": "thua co y nghia"
+    },
+    "g=40,EP": {
+      "S": 50,
+      "mean": -1.1532705479452054,
+      "sd": 2.5381292100669284,
+      "se": 0.35894567519319603,
+      "lo": -1.8745988882880873,
+      "hi": -0.4319422076023236,
+      "outcome": "thua co y nghia"
+    },
+    "g=100,-": {
+      "S": 50,
+      "mean": -1.6767408675799087,
+      "sd": 2.8276382816035515,
+      "se": 0.3998884407329095,
+      "lo": -2.480346775690987,
+      "hi": -0.8731349594688304,
+      "outcome": "thua co y nghia"
+    }
+  }
+}

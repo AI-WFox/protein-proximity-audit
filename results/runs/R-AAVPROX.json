@@ -1,0 +1,212 @@
+{
+  "_run_id": "R-AAVPROX",
+  "_script": "pipeline/aav_proximity.py",
+  "_commit": "3ad89a8",
+  "_dirty_files_at_start": [],
+  "_started": "2026-11-19T17:27:49Z",
+  "_finished": "2026-11-19T17:44:49Z",
+  "_wall_clock_seconds": 1020.1,
+  "_source": "FLIP AAV published split files (results/benchmarks/aav_splits.zip), modal length 735 aa",
+  "_landscape_n": 38265,
+  "_modal_length": 735,
+  "_n_variable_sites": 28,
+  "_n_test": 2500,
+  "_K": 96,
+  "_budget": 100,
+  "_n_pos_per_budget": 5,
+  "_seeds": 50,
+  "_seed_test": 20261120,
+  "_seed_base": 20261121,
+  "_positive_threshold": 3.3396837540619995,
+  "_base_rate_test": 0.0532,
+  "_label_status": "EXPLORATORY, post hoc, second unconfounded protein landscape (FLIP AAV). Does not touch the locked confirmatory test.",
+  "_reading_rule_fixed_before_run": {
+    "G1": "positive_matching_feasible and Spearman >= +0.70 and paired gain (g=100 - g=0) 95% CI > 0",
+    "G2": "positive_matching_feasible and Spearman >= +0.30 (otherwise)",
+    "G3": "positive_matching_feasible and Spearman < +0.30"
+  },
+  "positive_matching_feasible": true,
+  "pool_sizes": {
+    "near": 6620,
+    "far": 29145
+  },
+  "pool_positive_counts": {
+    "near": 549,
+    "far": 1232
+  },
+  "pool_positive_rate": {
+    "near": 8.293051359516616,
+    "far": 4.2271401612626525
+  },
+  "far_pool_median_fitness": -0.652572596755,
+  "near_pool_median_fitness": 0.626907905662,
+  "positive_concentration": [
+    {
+      "quantile": 0.95,
+      "threshold": 3.3396837540619995,
+      "near_pct": 8.293051359516616,
+      "far_pct": 4.2271401612626525,
+      "far_n": 1232
+    },
+    {
+      "quantile": 0.9,
+      "threshold": 2.615913579904,
+      "near_pct": 15.634441087613293,
+      "far_pct": 8.667009778692742,
+      "far_n": 2526
+    },
+    {
+      "quantile": 0.8,
+      "threshold": 1.72093751604,
+      "near_pct": 28.89728096676737,
+      "far_pct": 17.927603362497855,
+      "far_n": 5225
+    },
+    {
+      "quantile": 0.7,
+      "threshold": 1.132299671672,
+      "near_pct": 40.96676737160121,
+      "far_pct": 27.342597358037402,
+      "far_n": 7969
+    },
+    {
+      "quantile": 0.6,
+      "threshold": 0.571060305403,
+      "near_pct": 50.84592145015105,
+      "far_pct": 37.38548636129696,
+      "far_n": 10896
+    },
+    {
+      "quantile": 0.5,
+      "threshold": -0.309366258493,
+      "near_pct": 60.453172205438065,
+      "far_pct": 47.42837536455653,
+      "far_n": 13823
+    },
+    {
+      "quantile": 0.25,
+      "threshold": -3.63316999777,
+      "near_pct": 80.81570996978851,
+      "far_pct": 73.61125407445532,
+      "far_n": 21454
+    }
+  ],
+  "draw_sensitivity_50": {
+    "n_draws": 50,
+    "far_n_min": 28899,
+    "far_n_max": 29522,
+    "far_pos_q95_pct_min": 4.11,
+    "far_pos_q95_pct_max": 4.52,
+    "far_pos_q95_pct_mean": 4.34,
+    "pct_empty_q95": 0.0,
+    "pct_empty_q80": 0.0
+  },
+  "per_cell": [
+    {
+      "gold": 0,
+      "mean_enrichment": 1.280545112781955,
+      "sd_enrichment": 0.6319503173074291,
+      "mean_precision": 0.068125,
+      "mean_spearman": 0.29959060879387933,
+      "mean_leak_pct": 0.0,
+      "mean_positives_in_budget": 5.0,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 2,
+      "mean_enrichment": 1.3510338345864665,
+      "sd_enrichment": 0.4701412099996535,
+      "mean_precision": 0.071875,
+      "mean_spearman": 0.3163394841605791,
+      "mean_leak_pct": 0.12239999999999998,
+      "mean_positives_in_budget": 5.0,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 5,
+      "mean_enrichment": 1.417606516290727,
+      "sd_enrichment": 0.6858034783710149,
+      "mean_precision": 0.07541666666666667,
+      "mean_spearman": 0.28865895506999,
+      "mean_leak_pct": 0.2944,
+      "mean_positives_in_budget": 5.0,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 10,
+      "mean_enrichment": 1.3510338345864665,
+      "sd_enrichment": 0.5976397640088361,
+      "mean_precision": 0.071875,
+      "mean_spearman": 0.29966497695832645,
+      "mean_leak_pct": 0.5768,
+      "mean_positives_in_budget": 5.0,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 20,
+      "mean_enrichment": 1.2570488721804511,
+      "sd_enrichment": 0.6142196284549752,
+      "mean_precision": 0.06687499999999999,
+      "mean_spearman": 0.3021821442419105,
+      "mean_leak_pct": 1.1992000000000003,
+      "mean_positives_in_budget": 5.0,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 40,
+      "mean_enrichment": 1.1278195488721805,
+      "sd_enrichment": 0.71155996626587,
+      "mean_precision": 0.06,
+      "mean_spearman": 0.28802117940095795,
+      "mean_leak_pct": 2.2352,
+      "mean_positives_in_budget": 5.0,
+      "pct_constant": 0.0
+    },
+    {
+      "gold": 100,
+      "mean_enrichment": 1.0925751879699248,
+      "sd_enrichment": 0.6116666450108281,
+      "mean_precision": 0.058125,
+      "mean_spearman": 0.2573105259661826,
+      "mean_leak_pct": 5.419200000000001,
+      "mean_positives_in_budget": 5.0,
+      "pct_constant": 0.0
+    }
+  ],
+  "spearman_vs_gold": -0.7207499701564473,
+  "spearman_ci": [
+    -0.8928571428571429,
+    -0.14285714285714288
+  ],
+  "gain_g100_minus_g0": -0.18796992481203006,
+  "gain_g100_minus_g0_ci": [
+    -0.4464285714285714,
+    0.06667058270676642
+  ],
+  "crosses_chance": false,
+  "pct_constant_overall": 0.0,
+  "thresholds": [
+    {
+      "level": 1.0,
+      "leak_pct": null,
+      "ci_lo": 1.8144800522097715,
+      "ci_hi": 5.365882363636365,
+      "crossed_frac": 0.224
+    },
+    {
+      "level": 2.0,
+      "leak_pct": null,
+      "ci_lo": null,
+      "ci_hi": null,
+      "crossed_frac": 0.0
+    },
+    {
+      "level": 3.0,
+      "leak_pct": null,
+      "ci_lo": null,
+      "ci_hi": null,
+      "crossed_frac": 0.0
+    }
+  ],
+  "verdict": "G3 DOES NOT REPLICATE"
+}

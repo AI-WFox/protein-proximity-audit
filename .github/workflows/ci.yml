@@ -1,0 +1,41 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install minimal CLI dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pandas scipy
+
+      - name: Run proximity_audit unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Verify bundled demo split CLI
+        run: |
+          python tools/proximity_audit.py \
+            --data examples/demo_splits.csv --split-col split \
+            --train-val train --test-val test --seq-col sequence \
+            --label-col target --pred-col model_ridge --pred-col model_tree \
+            --plate-size 96 --bootstrap 100 --seed 0
+
+      - name: Verify archived artifact SHA-256 checksums
+        run: (cd results/runs && sha256sum -c SHA256SUMS.txt)
